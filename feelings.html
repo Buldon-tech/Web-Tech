@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Blaster Blue</title>
+    <link rel="stylesheet" href="feelings.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>How's your mood today? 🎭</h1>
+        <p class="belief-text">I believe your mood will change after this!</p>
+        <p style="font-size: 0.9rem; opacity: 0.8;">Tap an emoji to see the magic!</p>
+
+        <div class="emoji-grid" id="grid">
+            <div class="emoji-card" onclick="blast(this, 'Double the Joy! Keep smiling! 🎉', 'super happy energy tamil songs')">
+                <span>😊</span><p>Happy</p>
+            </div>
+            <div class="emoji-card" onclick="blast(this, 'Peace begins with a smile. Stay calm. 🧘‍♂️', 'peaceful melody calming tamil songs')">
+                <span>😠</span><p>Angry</p>
+            </div>
+            <div class="emoji-card" onclick="blast(this, 'Love makes everything beautiful! ❤️', 'soulful romantic tamil hits')">
+                <span>💖</span><p>Love</p>
+            </div>
+            <div class="emoji-card" onclick="blast(this, 'Believe in yourself. Better days are coming! ✨', 'positive motivation cheer up tamil songs')">
+                <span>💔</span><p>Sad</p>
+            </div>
+            <div class="emoji-card neutral" onclick="blast(this, 'Relax and enjoy the vibe! 🎵', 'latest feel good tamil playlist')">
+                <span>😐</span><p>Neutral</p>
+            </div>
+        </div>
+
+        <div id="result-display" class="hidden">
+            <h2 id="message"></h2>
+            <a id="song-link" href="#" target="_blank" class="btn-song">Listen to your Playlist 🎵</a>
+            <br>
+            <button class="reset-btn" onclick="location.reload()">Try Again 🔄</button>
+        </div>
+    </div>
+
+    <script src="feelings.js"></script>
+</body>
+</html>
